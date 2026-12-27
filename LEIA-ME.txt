@@ -1,0 +1,11 @@
+MOON AI — arquivos para publicar
+Envie TODOS os arquivos desta pasta para a raiz do repositório GitHub:
+index.html
+manifest.webmanifest
+sw.js
+moon-192.png
+moon-512.png
+
+Depois ative GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root) > Save.
+O site ficará público. Não coloque senhas, chaves de API ou dados pessoais.
+Esta é uma interface demonstrativa; o chat ainda não está ligado a um serviço de IA.
