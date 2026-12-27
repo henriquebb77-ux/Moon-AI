@@ -1,11 +1,13 @@
-MOON AI — arquivos para publicar
-Envie TODOS os arquivos desta pasta para a raiz do repositório GitHub:
-index.html
-manifest.webmanifest
-sw.js
-moon-192.png
-moon-512.png
+MOON AI — PACOTE PWA
+====================
+Conteúdo:
+- index.html: interface Moon AI
+- manifest.webmanifest: nome, ícone e configuração instalável
+- sw.js: cache básico para abrir depois de já ter carregado
+- icons/: ícones 192 e 512
 
-Depois ative GitHub Pages em Settings > Pages > Deploy from a branch > main > /(root) > Save.
-O site ficará público. Não coloque senhas, chaves de API ou dados pessoais.
-Esta é uma interface demonstrativa; o chat ainda não está ligado a um serviço de IA.
+IMPORTANTE:
+Para aparecer como aplicativo instalável no Android, publique esta pasta em um endereço HTTPS.
+Depois abra o endereço no Chrome e escolha "Instalar app" ou "Adicionar à tela inicial".
+Abrir index.html diretamente pelo gerenciador de arquivos NÃO instala uma PWA.
+Este pacote ainda é uma demonstração de interface; a IA real precisa de um servidor e uma API conectados.
